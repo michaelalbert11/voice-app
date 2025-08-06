@@ -1,0 +1,29 @@
+.flex {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+h1 {
+  margin-bottom: 1rem;
+  font-size: 45px;
+}
+@media (max-width: 768px) {
+  .flex {
+    flex-direction: column;
+  }
+}
+
+.image {
+  border: solid #909090;
+}
+
+.content {
+  max-width: 700px;
+  margin-top: 2rem;
+}
+
+p {
+  line-height: 1.5;
+  margin-top: 1rem;
+}
